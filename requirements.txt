@@ -1,0 +1,7 @@
+streamlit
+playwright
+playwright-stealth
+pandas
+beautifulsoup4
+aiohttp
+openpyxl
